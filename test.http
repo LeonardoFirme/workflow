@@ -1,0 +1,19 @@
+### Criar um Workflow
+POST http://127.0.0.1:3000/api/v1/workflows
+Content-Type: application/json
+
+{
+  "title": "Fluxo ERP Leonardo",
+  "version": 1,
+  "nodes": [
+    {
+      "id": "node_001",
+      "type": "trigger",
+      "label": "Entrada de NF",
+      "status": "DRAFT",
+      "metadata": {
+        "priority": "high"
+      }
+    }
+  ]
+}
